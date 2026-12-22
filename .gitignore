@@ -1,0 +1,27 @@
+# Python environments and generated files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.coverage
+coverage.xml
+.ruff_cache/
+
+# macOS and editor-local state
+.DS_Store
+
+# Local recordings, song sidecars, and generated exports are user data.
+# Keep media out of GitLab; automated tests use synthetic fixtures instead.
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.aac
+*.songs.json
